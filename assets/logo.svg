@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <g fill="none" stroke="none">
+    <!-- back mountain -->
+    <path d="M10 78 L38 34 L60 62 L74 44 L110 78 Z" fill="#2f6b45"/>
+    <!-- front mountain -->
+    <path d="M4 82 L30 46 L52 74 L68 52 L98 82 Z" fill="#4a9a63"/>
+    <!-- snow caps -->
+    <path d="M30 46 L38 56 L30 60 L23 56 Z" fill="#f5efe2"/>
+    <path d="M68 52 L74 60 L68 63 L62 60 Z" fill="#f5efe2"/>
+    <!-- base line -->
+    <rect x="4" y="82" width="106" height="3" rx="1.5" fill="#1e3a2b"/>
+  </g>
+</svg>

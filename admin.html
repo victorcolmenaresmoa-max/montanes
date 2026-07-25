@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Montañes — Administración</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@400;600;700;800&family=Tangerine:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- LOGIN -->
+  <div id="login-wrap" class="login-envoltura">
+    <div class="login-caja">
+      <svg class="hero-logo" viewBox="0 0 120 120"><path d="M10 78 L38 34 L60 62 L74 44 L110 78 Z" fill="#2f6b45"/><path d="M4 82 L30 46 L52 74 L68 52 L98 82 Z" fill="#4a9a63"/><path d="M30 46 L38 56 L30 60 L23 56 Z" fill="#f5efe2"/><path d="M68 52 L74 60 L68 63 L62 60 Z" fill="#f5efe2"/></svg>
+      <h1>Montañes</h1>
+      <p class="sub">Panel de administración</p>
+      <form id="form-login">
+        <div class="campo">
+          <label for="input-pass">Contraseña</label>
+          <input id="input-pass" type="password" placeholder="••••••••" autocomplete="current-password" required>
+        </div>
+        <p class="login-error" id="login-error"></p>
+        <button class="btn-pedir" type="submit" style="background:var(--monte)">Entrar</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- APP -->
+  <div id="app-wrap" style="display:none">
+    <div class="admin-top">
+      <a class="marca" href="admin.html" style="text-decoration:none">
+        <svg viewBox="0 0 120 120"><path d="M10 78 L38 34 L60 62 L74 44 L110 78 Z" fill="#4a9a63"/><path d="M4 82 L30 46 L52 74 L68 52 L98 82 Z" fill="#6bb883"/><path d="M30 46 L38 56 L30 60 L23 56 Z" fill="#f5efe2"/><path d="M68 52 L74 60 L68 63 L62 60 Z" fill="#f5efe2"/></svg>
+        <span class="nombre">Montañes</span>
+      </a>
+      <button class="admin-salir" id="btn-salir">Cerrar sesión</button>
+    </div>
+
+    <div class="tabs">
+      <button class="tab activo" data-tab="pedidos">Pedidos <span class="contador" id="contador-pedidos">0</span></button>
+      <button class="tab" data-tab="productos">Productos</button>
+    </div>
+
+    <!-- PANEL PEDIDOS -->
+    <section class="panel" id="panel-pedidos">
+      <div class="panel-cab">
+        <h2>Pedidos</h2>
+        <div class="acciones">
+          <button class="btn-refrescar" id="btn-refrescar-pedidos">↻ Actualizar</button>
+        </div>
+      </div>
+      <div id="lista-pedidos"></div>
+    </section>
+
+    <!-- PANEL PRODUCTOS -->
+    <section class="panel oculto" id="panel-productos">
+      <div class="panel-cab">
+        <h2>Productos</h2>
+        <div class="acciones">
+          <button class="btn-refrescar" id="btn-refrescar-prod">↻ Actualizar</button>
+          <button class="btn-nuevo" id="btn-nuevo">+ Nuevo producto</button>
+        </div>
+      </div>
+      <div id="tabla-productos"></div>
+    </section>
+  </div>
+
+  <!-- MODAL PRODUCTO -->
+  <div class="modal-fondo" id="modal-producto">
+    <div class="modal">
+      <h3 id="modal-titulo">Nuevo producto</h3>
+      <form id="form-producto">
+        <input type="hidden" name="id">
+        <div class="campo">
+          <label>Nombre *</label>
+          <input name="nombre" type="text" placeholder="Ej: Vino de Mora" required>
+        </div>
+        <div class="fila">
+          <div class="campo">
+            <label>Categoría</label>
+            <input name="categoria" type="text" placeholder="Vino / Vinagre" value="Vino">
+          </div>
+          <div class="campo">
+            <label>Sabor (subtítulo)</label>
+            <input name="sabor" type="text" placeholder="Ej: Vino de mora">
+          </div>
+        </div>
+        <div class="fila">
+          <div class="campo">
+            <label>Precio *</label>
+            <input name="precio" type="number" step="0.01" min="0" placeholder="0.00" required>
+          </div>
+          <div class="campo">
+            <label>Grado (°)</label>
+            <input name="grado" type="text" placeholder="Ej: 14">
+          </div>
+        </div>
+        <div class="campo">
+          <label>Descripción</label>
+          <textarea name="descripcion" rows="2" placeholder="Breve descripción del producto"></textarea>
+        </div>
+        <div class="campo">
+          <label>Imagen (URL, opcional)</label>
+          <input name="imagen" type="url" placeholder="https://...">
+          <div class="ayuda">Si la dejas vacía, se muestra una botella con el color elegido.</div>
+        </div>
+        <div class="fila">
+          <div class="campo">
+            <label>Color de la botella</label>
+            <input name="color" type="color" value="#6b1f2e" style="height:46px;padding:4px">
+          </div>
+          <div class="campo">
+            <label>Disponibilidad</label>
+            <select name="disponible">
+              <option value="true">Disponible</option>
+              <option value="false">Agotado</option>
+            </select>
+          </div>
+        </div>
+        <div class="acciones-modal">
+          <button type="button" class="btn-cancelar" id="btn-cancelar-modal">Cancelar</button>
+          <button type="submit" class="btn-guardar" id="btn-guardar">Guardar producto</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/util.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
