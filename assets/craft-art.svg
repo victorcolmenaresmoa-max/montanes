@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" role="img" aria-labelledby="title desc">
+  <title id="title">Paisaje artesanal andino</title>
+  <desc id="desc">Ilustración de una finca entre montañas con frutas y barricas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f0e3"/>
+      <stop offset="1" stop-color="#e3eadc"/>
+    </linearGradient>
+    <pattern id="lines" width="140" height="100" patternUnits="userSpaceOnUse">
+      <path d="M-20 70 C20 26 68 120 122 58 C158 18 192 84 210 64" fill="none" stroke="#2f6b45" stroke-width="2" opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="760" height="560" rx="38" fill="url(#bg)"/>
+  <rect width="760" height="560" rx="38" fill="url(#lines)"/>
+  <circle cx="600" cy="118" r="62" fill="#c69a3e" opacity=".75"/>
+  <path d="M0 330 L150 130 L278 280 L394 112 L570 320 L668 220 L760 322 L760 560 L0 560 Z" fill="#2f6b45"/>
+  <path d="M0 370 L120 250 L246 354 L354 224 L504 362 L610 278 L760 362 L760 560 L0 560 Z" fill="#4a9a63"/>
+  <path d="M394 112 L446 176 L394 192 L350 172 Z" fill="#f6f0e3"/>
+  <path d="M150 130 L194 184 L150 198 L114 180 Z" fill="#f6f0e3"/>
+  <path d="M0 420 C170 366 298 462 432 416 C580 366 676 424 760 400 L760 560 L0 560 Z" fill="#16301f"/>
+  <g transform="translate(172 326)">
+    <rect x="0" y="54" width="182" height="114" rx="8" fill="#f1e5cf"/>
+    <path d="M-18 62 L90 -8 L200 62 Z" fill="#6b1f2e"/>
+    <rect x="72" y="98" width="42" height="70" fill="#2f6b45"/>
+    <rect x="24" y="84" width="34" height="34" fill="#c9d7c2" stroke="#2f6b45" stroke-width="4"/>
+    <rect x="130" y="84" width="34" height="34" fill="#c9d7c2" stroke="#2f6b45" stroke-width="4"/>
+    <path d="M92 -2 L92 54" stroke="#f6f0e3" stroke-width="8"/>
+  </g>
+  <g transform="translate(480 384)">
+    <ellipse cx="56" cy="28" rx="52" ry="18" fill="#b78136"/>
+    <rect x="4" y="28" width="104" height="94" rx="18" fill="#9a6226"/>
+    <ellipse cx="56" cy="122" rx="52" ry="18" fill="#77471c"/>
+    <path d="M4 50 H108 M4 98 H108" stroke="#d5a550" stroke-width="8"/>
+    <path d="M34 18 V132 M78 18 V132" stroke="#5e3818" stroke-width="5" opacity=".75"/>
+  </g>
+  <g transform="translate(72 400)">
+    <path d="M30 54 C2 20 8 -12 38 -24 C50 6 50 30 42 58" fill="#4a9a63"/>
+    <path d="M38 56 C66 18 104 14 128 38 C92 44 66 56 50 76" fill="#2f6b45"/>
+    <circle cx="30" cy="82" r="25" fill="#6b1f2e"/>
+    <circle cx="62" cy="74" r="27" fill="#7d2d40"/>
+    <circle cx="92" cy="88" r="23" fill="#541426"/>
+    <circle cx="52" cy="106" r="24" fill="#5f1930"/>
+  </g>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720" role="img" aria-labelledby="title desc">
+  <title id="title">Botella artesanal Montañés entre montañas y frutas</title>
+  <desc id="desc">Ilustración decorativa de una botella de vino artesanal rodeada de montañas, uvas, moras y hojas.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6f0e3"/>
+      <stop offset="1" stop-color="#dfe7d8"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7d2d40"/>
+      <stop offset="0.48" stop-color="#511725"/>
+      <stop offset="1" stop-color="#2c0b13"/>
+    </linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf0"/>
+      <stop offset="1" stop-color="#eadfc7"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#16301f" flood-opacity=".22"/>
+    </filter>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <pattern id="topo" width="160" height="110" patternUnits="userSpaceOnUse">
+      <path d="M-20 80 C20 34 70 126 128 62 C166 20 208 92 220 74" fill="none" stroke="#2f6b45" stroke-width="2" opacity=".08"/>
+      <path d="M-30 102 C18 54 72 144 134 82 C176 39 214 110 236 90" fill="none" stroke="#2f6b45" stroke-width="2" opacity=".07"/>
+    </pattern>
+  </defs>
+
+  <circle cx="360" cy="360" r="320" fill="url(#sky)"/>
+  <circle cx="360" cy="360" r="320" fill="url(#topo)"/>
+  <circle cx="555" cy="164" r="76" fill="#c69a3e" opacity=".2" filter="url(#soft)"/>
+  <circle cx="152" cy="516" r="92" fill="#6b1f2e" opacity=".11" filter="url(#soft)"/>
+
+  <path d="M70 458 L204 244 L318 388 L414 266 L642 478 Z" fill="#2f6b45" opacity=".96"/>
+  <path d="M44 490 L168 324 L274 448 L360 344 L488 478 L664 490 Z" fill="#4a9a63"/>
+  <path d="M168 324 L205 370 L168 384 L140 365 Z" fill="#f6f0e3" opacity=".92"/>
+  <path d="M414 266 L459 322 L414 336 L378 316 Z" fill="#f6f0e3" opacity=".92"/>
+  <path d="M38 490 C190 464 248 522 360 498 C480 472 562 528 682 486 L682 584 L38 584 Z" fill="#16301f"/>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="368" cy="592" rx="116" ry="28" fill="#0d1f14" opacity=".24"/>
+    <rect x="336" y="108" width="64" height="86" rx="10" fill="#271f1c"/>
+    <rect x="326" y="180" width="84" height="44" rx="10" fill="#332822"/>
+    <path d="M326 218 C326 266 278 278 278 342 L278 574 C278 610 302 632 338 632 L398 632 C434 632 458 610 458 574 L458 342 C458 278 410 266 410 218 Z" fill="url(#bottle)"/>
+    <path d="M312 252 C295 294 298 340 298 406" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".15"/>
+    <rect x="296" y="388" width="144" height="166" rx="14" fill="url(#label)" stroke="#cdbd9d" stroke-width="3"/>
+    <path d="M318 434 L348 390 L370 420 L392 398 L420 438 Z" fill="#2f6b45"/>
+    <path d="M308 446 C350 432 388 460 430 442" fill="none" stroke="#4a9a63" stroke-width="4"/>
+    <text x="368" y="480" text-anchor="middle" font-family="Georgia, serif" font-size="29" font-weight="700" letter-spacing="4" fill="#16301f">MONTAÑÉS</text>
+    <text x="368" y="514" text-anchor="middle" font-family="Georgia, serif" font-size="16" letter-spacing="2" fill="#6b1f2e">VINO ARTESANAL</text>
+    <text x="368" y="538" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="1.5" fill="#5c554c">MÉRIDA · VENEZUELA</text>
+  </g>
+
+  <g transform="translate(118 420)">
+    <path d="M78 38 C48 12 12 12 -8 42 C26 42 48 56 64 78" fill="#2f6b45"/>
+    <path d="M76 40 C100 10 140 8 160 34 C128 40 104 56 88 80" fill="#4a9a63"/>
+    <circle cx="66" cy="86" r="28" fill="#5d1832"/>
+    <circle cx="101" cy="82" r="30" fill="#74213f"/>
+    <circle cx="82" cy="112" r="30" fill="#4e1129"/>
+    <circle cx="118" cy="114" r="24" fill="#6b1f2e"/>
+    <circle cx="95" cy="96" r="7" fill="#c69a3e" opacity=".35"/>
+  </g>
+
+  <g transform="translate(520 390)">
+    <path d="M40 40 C60 0 112 -4 140 26 C100 30 72 46 54 74" fill="#2f6b45"/>
+    <path d="M42 42 C16 8 -26 16 -40 46 C-2 44 20 58 32 82" fill="#4a9a63"/>
+    <circle cx="50" cy="88" r="22" fill="#6a2b8a"/>
+    <circle cx="82" cy="80" r="22" fill="#59216f"/>
+    <circle cx="110" cy="98" r="22" fill="#6b2d85"/>
+    <circle cx="68" cy="116" r="22" fill="#47185d"/>
+    <circle cx="99" cy="126" r="22" fill="#5c2474"/>
+  </g>
+
+  <g fill="none" stroke="#c69a3e" stroke-linecap="round" opacity=".72">
+    <path d="M128 198 C96 178 88 144 114 122" stroke-width="5"/>
+    <path d="M126 196 C148 174 156 146 146 120" stroke-width="3"/>
+    <path d="M588 264 C622 238 630 206 606 180" stroke-width="5"/>
+    <path d="M586 264 C564 240 558 214 570 188" stroke-width="3"/>
+  </g>
+  <g fill="#c69a3e">
+    <circle cx="114" cy="122" r="7"/><circle cx="146" cy="120" r="5"/><circle cx="606" cy="180" r="7"/><circle cx="570" cy="188" r="5"/>
+  </g>
+</svg>

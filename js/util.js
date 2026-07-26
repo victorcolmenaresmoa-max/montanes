@@ -46,7 +46,7 @@ const UI = {
         <path d="M-9 26 C-9 40 -18 44 -18 64 L-18 128 C-18 134 -13 138 -6 138 L6 138 C13 138 18 134 18 128 L18 64 C18 44 9 40 9 26 Z" fill="url(#g)" stroke="#241f1b" stroke-opacity="0.15"/>
         <rect x="-16" y="78" width="32" height="46" rx="3" fill="#f6f0e3" stroke="#d9cdb3"/>
         <path d="M-9 84 L-4 78 L0 82 L4 76 L9 84 Z" fill="#2f6b45"/>
-        <text x="0" y="100" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="9" letter-spacing="1" fill="#16301f">MONTAÑES</text>
+        <text x="0" y="100" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="9" letter-spacing="1" fill="#16301f">MONTAÑÉS</text>
         <text x="0" y="116" text-anchor="middle" font-family="Tangerine, cursive" font-size="13" fill="#2f6b45">${UI.escape(flavor)}</text>
       </g>
     </svg>`;

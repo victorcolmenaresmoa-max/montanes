@@ -1,4 +1,4 @@
-# Montañes — Tienda de vinos y vinagres naturales
+# Montañés — Tienda de vinos y vinagres naturales
 
 Página de ventas con **Google Sheets como base de datos** (vía Apps Script), lista para
 subir a **GitHub** y desplegar en **Vercel**. Sin carrito: el cliente arma su pedido

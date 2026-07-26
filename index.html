@@ -3,110 +3,356 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Montañes — Vinos y vinagres naturales</title>
-  <meta name="description" content="Vinos y vinagres artesanales 100% naturales, del campo a tu mesa. Mora, uva, cambur, guayaba y más, hechos en los Andes.">
+  <title>Montañés — Vinos y vinagres artesanales</title>
+  <meta name="description" content="Vinos y vinagres artesanales 100% naturales, elaborados con fruta de temporada en los Andes venezolanos.">
+  <meta name="theme-color" content="#16301f">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@400;600;700;800&family=Tangerine:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@400;500;600;700;800&family=Tangerine:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <div class="anuncio">
+    <div class="contenedor anuncio-inner">
+      <span>Hecho artesanalmente en los Andes venezolanos</span>
+      <span class="anuncio-separador">•</span>
+      <span>Fruta real · Procesos naturales · Sabor de origen</span>
+    </div>
+  </div>
 
-  <header class="encabezado">
-    <div class="contenedor">
-      <a class="marca" href="#top">
-        <svg viewBox="0 0 120 120"><path d="M10 78 L38 34 L60 62 L74 44 L110 78 Z" fill="#2f6b45"/><path d="M4 82 L30 46 L52 74 L68 52 L98 82 Z" fill="#4a9a63"/><path d="M30 46 L38 56 L30 60 L23 56 Z" fill="#f5efe2"/><path d="M68 52 L74 60 L68 63 L62 60 Z" fill="#f5efe2"/></svg>
-        <span class="nombre">Montañes</span>
+  <header class="encabezado" id="encabezado">
+    <div class="contenedor header-inner">
+      <a class="marca" href="#top" aria-label="Ir al inicio de Montañés">
+        <img src="assets/logo.svg" alt="Logo Montañés" width="44" height="44">
+        <span class="marca-texto">
+          <span class="nombre">Montañés</span>
+          <span class="marca-sub">Bodega artesanal</span>
+        </span>
       </a>
-      <a class="nav-cta" href="#pedido">Hacer pedido</a>
+
+      <nav class="nav-principal" id="nav-principal" aria-label="Navegación principal">
+        <a href="#historia">Nuestra esencia</a>
+        <a href="#productos">Productos</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#pedido">Tu pedido</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="nav-cta" href="#pedido">
+          <span>Hacer pedido</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-principal">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- HERO -->
-  <section class="hero topo" id="top">
-    <svg class="hero-borde" viewBox="0 0 1440 46" preserveAspectRatio="none"><path d="M0 46 C 240 6 480 6 720 26 C 960 46 1200 46 1440 12 L1440 46 Z"/></svg>
-    <div class="contenedor">
-      <svg class="hero-logo" viewBox="0 0 120 120"><path d="M10 78 L38 34 L60 62 L74 44 L110 78 Z" fill="#2f6b45"/><path d="M4 82 L30 46 L52 74 L68 52 L98 82 Z" fill="#4a9a63"/><path d="M30 46 L38 56 L30 60 L23 56 Z" fill="#f5efe2"/><path d="M68 52 L74 60 L68 63 L62 60 Z" fill="#f5efe2"/></svg>
-      <div class="kicker">Del campo a tu mesa</div>
-      <h1>Montañes</h1>
-      <p class="sub">Vinos y vinagres artesanales, hechos a mano en los Andes con fruta de temporada. Sin químicos, como se hacía antes.</p>
-      <div class="sellos">
-        <span class="sello">100% Natural</span>
-        <span class="sello">Artesanal</span>
-        <span class="sello">Fruta de los Andes</span>
-      </div>
-      <a class="hero-cta" href="#productos">Ver productos</a>
-    </div>
-  </section>
+  <main>
+    <section class="hero topo" id="top">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="contenedor hero-grid">
+        <div class="hero-copy" data-reveal>
+          <div class="hero-kicker"><span></span> Del campo a tu mesa</div>
+          <h1>El sabor de la montaña, <em>embotellado.</em></h1>
+          <p class="hero-sub">Vinos y vinagres artesanales hechos con fruta de temporada, paciencia y tradición. Una experiencia auténtica nacida en Mérida.</p>
 
-  <!-- PRODUCTOS -->
-  <section class="seccion" id="productos">
-    <div class="contenedor">
-      <div class="seccion-cab">
-        <div class="eyebrow">Nuestra bodega</div>
-        <h2>Vinos y vinagres</h2>
-        <p>Cada botella nace de una cosecha distinta. Elige la cantidad y arma tu pedido; nosotros te escribimos por WhatsApp para el pago.</p>
-      </div>
-      <div class="filtros" id="filtros"></div>
-      <div class="grid" id="grid-productos"></div>
-    </div>
-  </section>
+          <div class="hero-actions">
+            <a class="btn btn-primario" href="#productos">Descubrir sabores</a>
+            <a class="btn btn-secundario" href="#historia">
+              Conoce nuestra esencia
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
 
-  <!-- PEDIDO -->
-  <section class="seccion pedido-wrap" id="pedido">
-    <div class="contenedor">
-      <div class="seccion-cab">
-        <div class="eyebrow">Tu pedido</div>
-        <h2>Completa tus datos</h2>
-        <p>Sin carrito ni pagos en línea: dejas tu pedido y te contactamos para coordinar el pago y la entrega.</p>
-      </div>
-
-      <div class="pedido-grid">
-        <div class="resumen">
-          <h3>Resumen</h3>
-          <div id="resumen-lista"></div>
-          <div class="resumen-total">
-            <span class="t-label">Total estimado</span>
-            <span class="t-val" id="resumen-total-val">—</span>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-icon">100%</span>
+              <span><b>Natural</b><small>Sin químicos añadidos</small></span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">✦</span>
+              <span><b>Artesanal</b><small>Elaborado en pequeños lotes</small></span>
+            </div>
+            <div class="trust-item">
+              <span class="trust-icon">⌁</span>
+              <span><b>Andino</b><small>Fruta de nuestra tierra</small></span>
+            </div>
           </div>
         </div>
 
-        <div class="form-card">
-          <h3>Datos de entrega</h3>
-          <form id="form-pedido" novalidate>
-            <div class="campo">
-              <label for="nombre">Nombre y apellido *</label>
-              <input id="nombre" name="nombre" type="text" placeholder="Ej: María Pérez" required>
+        <div class="hero-visual" data-reveal data-delay="140">
+          <div class="hero-art-wrap">
+            <div class="hero-badge hero-badge-top">
+              <span class="badge-dot"></span>
+              Fruta de temporada
             </div>
-            <div class="campo">
-              <label for="telefono">WhatsApp / Teléfono *</label>
-              <input id="telefono" name="telefono" type="tel" placeholder="Ej: 0412 000 0000" required>
-              <div class="ayuda">Te escribiremos a este número para coordinar el pago.</div>
+            <img class="hero-art" src="assets/hero-art.svg" alt="Botella artesanal Montañés rodeada de montañas y frutas">
+            <div class="hero-badge hero-badge-bottom">
+              <span class="badge-num">01</span>
+              <span><b>Origen auténtico</b><small>Lagunillas, Mérida</small></span>
             </div>
-            <div class="campo">
-              <label for="direccion">Dirección o zona de entrega</label>
-              <input id="direccion" name="direccion" type="text" placeholder="Sector, calle, referencia...">
-            </div>
-            <div class="campo">
-              <label for="notas">Notas (opcional)</label>
-              <textarea id="notas" name="notas" rows="2" placeholder="¿Algo que debamos saber?"></textarea>
-            </div>
-            <button class="btn-pedir" id="btn-pedir" type="submit" disabled>Realizar pedido</button>
-          </form>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+      <div class="hero-scroll" aria-hidden="true"><span></span>Descubre</div>
+    </section>
+
+    <section class="brand-strip" aria-label="Atributos de Montañés">
+      <div class="brand-track">
+        <span>Fruta real</span><i>✦</i><span>Tradición andina</span><i>✦</i><span>Pequeños lotes</span><i>✦</i><span>Fermentación artesanal</span><i>✦</i><span>Hecho en Mérida</span><i>✦</i>
+        <span>Fruta real</span><i>✦</i><span>Tradición andina</span><i>✦</i><span>Pequeños lotes</span><i>✦</i><span>Fermentación artesanal</span><i>✦</i><span>Hecho en Mérida</span><i>✦</i>
+      </div>
+    </section>
+
+    <section class="seccion historia" id="historia">
+      <div class="contenedor historia-grid">
+        <div class="historia-visual" data-reveal>
+          <div class="visual-frame">
+            <img src="assets/craft-art.svg" alt="Finca artesanal entre montañas andinas" loading="lazy">
+            <div class="visual-sello">
+              <span>Hecho con</span>
+              <strong>tiempo</strong>
+              <small>y tradición</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="historia-copy" data-reveal data-delay="100">
+          <div class="eyebrow">Nuestra esencia</div>
+          <h2>Una bodega con raíces profundas</h2>
+          <p class="lead">Montañés nace del respeto por la fruta, la tierra y los procesos que no necesitan prisa.</p>
+          <p>Cada botella empieza con una cosecha distinta. Seleccionamos frutas maduras, trabajamos en lotes pequeños y dejamos que el tiempo haga su parte para lograr sabores honestos, aromáticos y llenos de carácter.</p>
+
+          <div class="historia-puntos">
+            <article>
+              <span class="punto-num">01</span>
+              <div><h3>Fruta seleccionada</h3><p>Elegimos materia prima de temporada para preservar su aroma y personalidad.</p></div>
+            </article>
+            <article>
+              <span class="punto-num">02</span>
+              <div><h3>Proceso cuidado</h3><p>Producción artesanal con atención a cada etapa, desde la fruta hasta la botella.</p></div>
+            </article>
+            <article>
+              <span class="punto-num">03</span>
+              <div><h3>Sabor de origen</h3><p>Perfiles frutales que celebran la riqueza y diversidad de los Andes.</p></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion productos-seccion" id="productos">
+      <div class="contenedor">
+        <div class="seccion-cab seccion-cab-grid" data-reveal>
+          <div>
+            <div class="eyebrow">Nuestra bodega</div>
+            <h2>Sabores que cuentan una historia</h2>
+          </div>
+          <p>Cada botella nace de una cosecha distinta. Elige tus favoritos, arma tu pedido y coordinamos contigo el pago y la entrega por WhatsApp.</p>
+        </div>
+        <div class="productos-toolbar" data-reveal>
+          <div class="filtros" id="filtros"></div>
+          <span class="productos-nota"><span></span> Disponibilidad actualizada</span>
+        </div>
+        <div class="grid" id="grid-productos"></div>
+      </div>
+    </section>
+
+    <section class="seccion proceso" id="proceso">
+      <div class="contenedor">
+        <div class="seccion-cab seccion-cab-clara" data-reveal>
+          <div class="eyebrow">De la fruta a tu copa</div>
+          <h2>Un proceso simple, hecho con cuidado</h2>
+          <p>Respetamos el ritmo natural de cada ingrediente para convertirlo en una bebida con identidad.</p>
+        </div>
+
+        <div class="proceso-grid">
+          <article class="proceso-card" data-reveal>
+            <span class="proceso-icono">01</span>
+            <div class="proceso-dibujo">⌁</div>
+            <h3>Seleccionamos</h3>
+            <p>Escogemos fruta madura y de temporada por su frescura, aroma y calidad.</p>
+          </article>
+          <article class="proceso-card" data-reveal data-delay="80">
+            <span class="proceso-icono">02</span>
+            <div class="proceso-dibujo">◌</div>
+            <h3>Transformamos</h3>
+            <p>Preparamos cada lote de manera artesanal, cuidando proporciones y tiempos.</p>
+          </article>
+          <article class="proceso-card" data-reveal data-delay="160">
+            <span class="proceso-icono">03</span>
+            <div class="proceso-dibujo">⌛</div>
+            <h3>Esperamos</h3>
+            <p>La fermentación y el reposo desarrollan el cuerpo, el aroma y la profundidad.</p>
+          </article>
+          <article class="proceso-card" data-reveal data-delay="240">
+            <span class="proceso-icono">04</span>
+            <div class="proceso-dibujo">♢</div>
+            <h3>Compartimos</h3>
+            <p>Embotellamos en pequeños lotes para llevar el sabor de la montaña a tu mesa.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion momentos">
+      <div class="contenedor">
+        <div class="seccion-cab" data-reveal>
+          <div class="eyebrow">Disfrútalo a tu manera</div>
+          <h2>Hay un Montañés para cada momento</h2>
+          <p>Una botella artesanal convierte lo cotidiano en una ocasión especial.</p>
+        </div>
+
+        <div class="momentos-grid">
+          <article class="momento momento-grande" data-reveal>
+            <div class="momento-icon">✦</div>
+            <div>
+              <span>Para compartir</span>
+              <h3>Sobremesas que duran un poco más</h3>
+              <p>Una bebida frutal, una buena conversación y la calma de disfrutar sin prisa.</p>
+            </div>
+          </article>
+          <article class="momento" data-reveal data-delay="70">
+            <div class="momento-icon">⌂</div>
+            <div><span>Para regalar</span><h3>Un detalle con origen</h3><p>Artesanal, auténtico y diferente.</p></div>
+          </article>
+          <article class="momento momento-vino" data-reveal data-delay="140">
+            <div class="momento-icon">◇</div>
+            <div><span>Para celebrar</span><h3>Brindis con personalidad</h3><p>Sabores memorables para tus momentos especiales.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion pedido-wrap" id="pedido">
+      <div class="pedido-deco pedido-deco-1"></div>
+      <div class="pedido-deco pedido-deco-2"></div>
+      <div class="contenedor">
+        <div class="seccion-cab seccion-cab-clara" data-reveal>
+          <div class="eyebrow">Tu selección</div>
+          <h2>Arma tu pedido en pocos pasos</h2>
+          <p>Selecciona tus productos, completa tus datos y nos comunicaremos contigo para coordinar el pago y la entrega.</p>
+        </div>
+
+        <div class="pedido-grid">
+          <aside class="resumen" data-reveal>
+            <div class="resumen-head">
+              <div>
+                <span class="mini-label">Tu cesta</span>
+                <h3>Resumen del pedido</h3>
+              </div>
+              <span class="resumen-badge" id="resumen-cantidad">0 productos</span>
+            </div>
+            <div id="resumen-lista"></div>
+            <div class="resumen-total">
+              <span class="t-label">Total estimado<small>Pago coordinado por WhatsApp</small></span>
+              <span class="t-val" id="resumen-total-val">—</span>
+            </div>
+            <div class="resumen-seguro"><span>✓</span> No necesitas pagar en línea</div>
+          </aside>
+
+          <div class="form-card" data-reveal data-delay="100">
+            <div class="form-card-head">
+              <div>
+                <span class="mini-label">Datos de contacto</span>
+                <h3>¿A dónde llevamos el sabor?</h3>
+              </div>
+              <span class="paso-pill">Paso final</span>
+            </div>
+            <form id="form-pedido" novalidate>
+              <div class="campo">
+                <label for="nombre">Nombre y apellido *</label>
+                <div class="input-wrap">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21a8 8 0 0 0-16 0M12 13a5 5 0 1 0 0-10 5 5 0 0 0 0 10Z"/></svg>
+                  <input id="nombre" name="nombre" type="text" placeholder="Ej: María Pérez" required>
+                </div>
+              </div>
+              <div class="campo">
+                <label for="telefono">WhatsApp / Teléfono *</label>
+                <div class="input-wrap">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.62 2.63a2 2 0 0 1-.45 2.11L8 9.73a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.85.29 1.73.5 2.63.62A2 2 0 0 1 22 16.92Z"/></svg>
+                  <input id="telefono" name="telefono" type="tel" placeholder="Ej: 0412 000 0000" required>
+                </div>
+                <div class="ayuda">Te escribiremos a este número para coordinar el pago.</div>
+              </div>
+              <div class="campo">
+                <label for="direccion">Dirección o zona de entrega</label>
+                <div class="input-wrap">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                  <input id="direccion" name="direccion" type="text" placeholder="Sector, calle, referencia...">
+                </div>
+              </div>
+              <div class="campo">
+                <label for="notas">Notas (opcional)</label>
+                <textarea id="notas" name="notas" rows="3" placeholder="¿Algo que debamos saber?"></textarea>
+              </div>
+              <button class="btn-pedir" id="btn-pedir" type="submit" disabled>
+                <span>Realizar pedido</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+              <p class="form-legal">Al enviar, aceptas que te contactemos exclusivamente para gestionar tu pedido.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion faq">
+      <div class="contenedor faq-grid">
+        <div class="faq-copy" data-reveal>
+          <div class="eyebrow">Preguntas frecuentes</div>
+          <h2>Todo claro antes de brindar</h2>
+          <p>Queremos que pedir sea tan sencillo como elegir tu sabor favorito.</p>
+          <a href="#pedido" class="link-flecha">Armar mi pedido <span>→</span></a>
+        </div>
+        <div class="faq-lista" data-reveal data-delay="100">
+          <details open>
+            <summary>¿Cómo realizo el pago?<span>+</span></summary>
+            <p>Después de enviar tu pedido, te contactamos por WhatsApp para confirmar disponibilidad, método de pago y entrega.</p>
+          </details>
+          <details>
+            <summary>¿Los productos son naturales?<span>+</span></summary>
+            <p>Nuestra propuesta se basa en fruta real, elaboración artesanal y procesos cuidados en pequeños lotes.</p>
+          </details>
+          <details>
+            <summary>¿Puedo pedir varias botellas?<span>+</span></summary>
+            <p>Sí. Usa los controles de cantidad en cada producto y el resumen se actualizará automáticamente.</p>
+          </details>
+          <details>
+            <summary>¿Dónde se elaboran?<span>+</span></summary>
+            <p>Montañés nace en Lagunillas, Mérida, inspirado por la fruta y la tradición de los Andes venezolanos.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="floating-order" id="floating-order" href="#pedido" aria-label="Ver pedido">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.4 11.4a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.6L21 7H6M10 21a1 1 0 1 1-2 0 1 1 0 0 1 2 0ZM19 21a1 1 0 1 1-2 0 1 1 0 0 1 2 0Z"/></svg>
+    <span id="floating-order-count">0</span>
+  </a>
 
   <footer class="pie">
-    <div class="contenedor">
-      <div>
-        <a class="marca" href="#top" style="margin-bottom:10px">
-          <svg viewBox="0 0 120 120" style="width:30px;height:30px"><path d="M10 78 L38 34 L60 62 L74 44 L110 78 Z" fill="#4a9a63"/><path d="M4 82 L30 46 L52 74 L68 52 L98 82 Z" fill="#6bb883"/></svg>
-          <span class="nombre">Montañes</span>
+    <div class="pie-topo"></div>
+    <div class="contenedor pie-grid">
+      <div class="pie-brand">
+        <a class="marca" href="#top">
+          <img src="assets/logo.svg" alt="Logo Montañés" width="48" height="48">
+          <span class="marca-texto"><span class="nombre">Montañés</span><span class="marca-sub">Bodega artesanal</span></span>
         </a>
-        <p>Vinos y vinagres 100% naturales, del campo a tu mesa.</p>
+        <p>Vinos y vinagres artesanales inspirados en la fruta, la tierra y el tiempo.</p>
+        <div class="pie-sellos"><span>100% natural</span><span>Hecho en Mérida</span></div>
+      </div>
+      <div>
+        <h4>Explora</h4>
+        <a href="#historia">Nuestra esencia</a>
+        <a href="#productos">Productos</a>
+        <a href="#proceso">Proceso artesanal</a>
+        <a href="#pedido">Hacer un pedido</a>
       </div>
       <div>
         <h4>Contacto</h4>
@@ -116,12 +362,15 @@
       </div>
       <div>
         <h4>Cómo funciona</h4>
-        <p>1. Elige tus productos.</p>
-        <p>2. Deja tu pedido y tus datos.</p>
-        <p>3. Te escribimos por WhatsApp para el pago.</p>
+        <p>Elige tus productos.</p>
+        <p>Completa tus datos.</p>
+        <p>Coordinamos por WhatsApp.</p>
       </div>
     </div>
-    <div class="pie-bottom">© <span id="anio"></span> Montañes · Hecho con fruta de los Andes</div>
+    <div class="contenedor pie-bottom">
+      <span>© <span id="anio"></span> Montañés. Todos los derechos reservados.</span>
+      <span>Hecho con fruta de los Andes</span>
+    </div>
   </footer>
 
   <script src="js/config.js"></script>

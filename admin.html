@@ -3,12 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Montañes — Administración</title>
+  <title>Montañés — Administración</title>
   <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#16301f">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@400;600;700;800&family=Tangerine:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Karla:wght@400;500;600;700;800&family=Tangerine:wght@700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/admin.css">
 </head>
@@ -16,64 +17,223 @@
 
   <!-- LOGIN -->
   <div id="login-wrap" class="login-envoltura">
-    <div class="login-caja">
-      <svg class="hero-logo" viewBox="0 0 120 120"><path d="M10 78 L38 34 L60 62 L74 44 L110 78 Z" fill="#2f6b45"/><path d="M4 82 L30 46 L52 74 L68 52 L98 82 Z" fill="#4a9a63"/><path d="M30 46 L38 56 L30 60 L23 56 Z" fill="#f5efe2"/><path d="M68 52 L74 60 L68 63 L62 60 Z" fill="#f5efe2"/></svg>
-      <h1>Montañes</h1>
-      <p class="sub">Panel de administración</p>
-      <form id="form-login">
-        <div class="campo">
-          <label for="input-pass">Contraseña</label>
-          <input id="input-pass" type="password" placeholder="••••••••" autocomplete="current-password" required>
+    <div class="login-ambient login-ambient-1"></div>
+    <div class="login-ambient login-ambient-2"></div>
+
+    <section class="login-showcase">
+      <a class="marca login-marca" href="index.html" aria-label="Volver a la tienda Montañés">
+        <img src="assets/logo.svg" alt="Logo Montañés" width="56" height="56">
+        <span class="marca-texto">
+          <span class="nombre">Montañés</span>
+          <span class="marca-sub">Bodega artesanal</span>
+        </span>
+      </a>
+
+      <div class="login-showcase-copy">
+        <span class="admin-eyebrow">Centro de gestión</span>
+        <h1>Todo tu negocio,<br><em>en un solo lugar.</em></h1>
+        <p>Gestiona pedidos, productos y clientes desde una experiencia clara, rápida y diseñada para ayudarte a tomar mejores decisiones.</p>
+      </div>
+
+      <div class="login-features">
+        <article><span>01</span><div><b>Pedidos organizados</b><small>Visualiza y actualiza cada estado.</small></div></article>
+        <article><span>02</span><div><b>Contacto inmediato</b><small>Responde directamente por WhatsApp.</small></div></article>
+        <article><span>03</span><div><b>Catálogo en control</b><small>Edita precios y disponibilidad.</small></div></article>
+      </div>
+    </section>
+
+    <section class="login-panel">
+      <div class="login-caja">
+        <div class="login-mobile-brand">
+          <img src="assets/logo.svg" alt="Logo Montañés">
+          <span>Montañés</span>
         </div>
-        <p class="login-error" id="login-error"></p>
-        <button class="btn-pedir" type="submit" style="background:var(--monte)">Entrar</button>
-      </form>
-    </div>
+        <div class="login-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        </div>
+        <span class="login-label">Acceso privado</span>
+        <h2>Bienvenido de nuevo</h2>
+        <p class="sub">Ingresa tu contraseña para acceder al panel administrativo.</p>
+        <form id="form-login">
+          <div class="campo">
+            <label for="input-pass">Contraseña</label>
+            <div class="login-input-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+              <input id="input-pass" type="password" placeholder="••••••••" autocomplete="current-password" required>
+            </div>
+          </div>
+          <p class="login-error" id="login-error"></p>
+          <button class="login-btn" type="submit">
+            <span>Entrar al panel</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </form>
+        <a class="volver-tienda" href="index.html">← Volver a la tienda</a>
+      </div>
+    </section>
   </div>
 
   <!-- APP -->
-  <div id="app-wrap" style="display:none">
-    <div class="admin-top">
-      <a class="marca" href="admin.html" style="text-decoration:none">
-        <svg viewBox="0 0 120 120"><path d="M10 78 L38 34 L60 62 L74 44 L110 78 Z" fill="#4a9a63"/><path d="M4 82 L30 46 L52 74 L68 52 L98 82 Z" fill="#6bb883"/><path d="M30 46 L38 56 L30 60 L23 56 Z" fill="#f5efe2"/><path d="M68 52 L74 60 L68 63 L62 60 Z" fill="#f5efe2"/></svg>
-        <span class="nombre">Montañes</span>
+  <div id="app-wrap" class="admin-app" style="display:none">
+    <aside class="admin-sidebar">
+      <a class="marca sidebar-marca" href="admin.html">
+        <img src="assets/logo.svg" alt="Logo Montañés" width="46" height="46">
+        <span class="marca-texto">
+          <span class="nombre">Montañés</span>
+          <span class="marca-sub">Administración</span>
+        </span>
       </a>
-      <button class="admin-salir" id="btn-salir">Cerrar sesión</button>
-    </div>
 
-    <div class="tabs">
-      <button class="tab activo" data-tab="pedidos">Pedidos <span class="contador" id="contador-pedidos">0</span></button>
-      <button class="tab" data-tab="productos">Productos</button>
-    </div>
+      <div class="sidebar-section-label">Menú principal</div>
+      <nav class="tabs admin-nav" aria-label="Secciones del panel">
+        <button class="tab activo" data-tab="pedidos">
+          <span class="tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2h12l2 5H4l2-5ZM5 7v15h14V7M9 11h6"/></svg></span>
+          <span>Pedidos</span>
+          <span class="contador" id="contador-pedidos">0</span>
+        </button>
+        <button class="tab" data-tab="productos">
+          <span class="tab-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7 12 3l8 4-8 4-8-4ZM4 7v10l8 4 8-4V7M12 11v10"/></svg></span>
+          <span>Productos</span>
+        </button>
+      </nav>
 
-    <!-- PANEL PEDIDOS -->
-    <section class="panel" id="panel-pedidos">
-      <div class="panel-cab">
-        <h2>Pedidos</h2>
-        <div class="acciones">
-          <button class="btn-refrescar" id="btn-refrescar-pedidos">↻ Actualizar</button>
-        </div>
+      <div class="sidebar-card">
+        <span class="sidebar-card-icon">✦</span>
+        <b>Tu tienda está activa</b>
+        <small>Los clientes pueden enviar pedidos desde la página principal.</small>
+        <a href="index.html" target="_blank" rel="noopener">Ver tienda <span>↗</span></a>
       </div>
-      <div id="lista-pedidos"></div>
-    </section>
 
-    <!-- PANEL PRODUCTOS -->
-    <section class="panel oculto" id="panel-productos">
-      <div class="panel-cab">
-        <h2>Productos</h2>
-        <div class="acciones">
-          <button class="btn-refrescar" id="btn-refrescar-prod">↻ Actualizar</button>
-          <button class="btn-nuevo" id="btn-nuevo">+ Nuevo producto</button>
+      <button class="admin-salir" id="btn-salir">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3M14 3h6a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1h-6"/></svg>
+        Cerrar sesión
+      </button>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-top">
+        <div>
+          <span class="admin-top-label">Panel administrativo</span>
+          <h1>Buenos días, Montañés</h1>
         </div>
+        <div class="admin-top-actions">
+          <div class="admin-date">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg>
+            <span id="admin-fecha">—</span>
+          </div>
+          <a class="admin-store-link" href="index.html" target="_blank" rel="noopener" aria-label="Abrir tienda">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M10 14 21 3M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"/></svg>
+          </a>
+        </div>
+      </header>
+
+      <div class="admin-content">
+        <section class="admin-welcome">
+          <div>
+            <span class="admin-eyebrow">Resumen general</span>
+            <h2>Así marcha tu bodega hoy</h2>
+            <p>Consulta lo más importante de un vistazo y gestiona cada detalle desde aquí.</p>
+          </div>
+          <div class="welcome-mark" aria-hidden="true"><img src="assets/logo.svg" alt=""></div>
+        </section>
+
+        <section class="stats-grid" aria-label="Resumen de estadísticas">
+          <article class="stat-card stat-pendientes">
+            <div class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+            <div><span>Pedidos pendientes</span><strong id="stat-pendientes">0</strong><small>Por atender</small></div>
+          </article>
+          <article class="stat-card stat-confirmados">
+            <div class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg></div>
+            <div><span>Confirmados</span><strong id="stat-confirmados">0</strong><small>En proceso</small></div>
+          </article>
+          <article class="stat-card stat-ingresos">
+            <div class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 6.5c0-1.4-2.2-2.5-5-2.5S7 5.1 7 6.5 9.2 9 12 9s5 1.1 5 2.5-2.2 2.5-5 2.5-5 1.1-5 2.5S9.2 19 12 19s5-1.1 5-2.5"/></svg></div>
+            <div><span>Ventas registradas</span><strong id="stat-ingresos">$0</strong><small>No canceladas</small></div>
+          </article>
+          <article class="stat-card stat-productos">
+            <div class="stat-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7 12 3l8 4-8 4-8-4ZM4 7v10l8 4 8-4V7M12 11v10"/></svg></div>
+            <div><span>Productos disponibles</span><strong id="stat-productos">0</strong><small>En catálogo</small></div>
+          </article>
+        </section>
+
+        <!-- PANEL PEDIDOS -->
+        <section class="panel" id="panel-pedidos">
+          <div class="panel-cab">
+            <div>
+              <span class="panel-kicker">Gestión de pedidos</span>
+              <h2>Pedidos recientes</h2>
+              <p>Revisa la información, contacta al cliente y actualiza el estado.</p>
+            </div>
+            <div class="acciones">
+              <button class="btn-refrescar" id="btn-refrescar-pedidos">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66L20 8M20 3v5h-5"/></svg>
+                Actualizar
+              </button>
+            </div>
+          </div>
+
+          <div class="panel-toolbar">
+            <label class="admin-search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+              <input id="busqueda-pedidos" type="search" placeholder="Buscar por cliente, teléfono o pedido...">
+            </label>
+            <label class="admin-filter">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+              <select id="filtro-estado" aria-label="Filtrar pedidos por estado">
+                <option value="todos">Todos los estados</option>
+                <option value="pendiente">Pendientes</option>
+                <option value="confirmado">Confirmados</option>
+                <option value="entregado">Entregados</option>
+                <option value="cancelado">Cancelados</option>
+              </select>
+            </label>
+          </div>
+          <div id="lista-pedidos" class="pedidos-lista"></div>
+        </section>
+
+        <!-- PANEL PRODUCTOS -->
+        <section class="panel oculto" id="panel-productos">
+          <div class="panel-cab">
+            <div>
+              <span class="panel-kicker">Gestión de catálogo</span>
+              <h2>Productos</h2>
+              <p>Actualiza sabores, precios, imágenes y disponibilidad.</p>
+            </div>
+            <div class="acciones">
+              <button class="btn-refrescar" id="btn-refrescar-prod">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66L20 8M20 3v5h-5"/></svg>
+                Actualizar
+              </button>
+              <button class="btn-nuevo" id="btn-nuevo">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                Nuevo producto
+              </button>
+            </div>
+          </div>
+
+          <div class="panel-toolbar productos-toolbar-admin">
+            <label class="admin-search">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+              <input id="busqueda-productos" type="search" placeholder="Buscar productos o categorías...">
+            </label>
+            <span class="catalogo-count" id="catalogo-count">0 productos</span>
+          </div>
+          <div id="tabla-productos"></div>
+        </section>
       </div>
-      <div id="tabla-productos"></div>
-    </section>
+    </main>
   </div>
 
   <!-- MODAL PRODUCTO -->
-  <div class="modal-fondo" id="modal-producto">
+  <div class="modal-fondo" id="modal-producto" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
     <div class="modal">
-      <h3 id="modal-titulo">Nuevo producto</h3>
+      <div class="modal-head">
+        <div>
+          <span class="panel-kicker">Catálogo Montañés</span>
+          <h3 id="modal-titulo">Nuevo producto</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Cerrar modal">×</button>
+      </div>
       <form id="form-producto">
         <input type="hidden" name="id">
         <div class="campo">
@@ -102,17 +262,17 @@
         </div>
         <div class="campo">
           <label>Descripción</label>
-          <textarea name="descripcion" rows="2" placeholder="Breve descripción del producto"></textarea>
+          <textarea name="descripcion" rows="3" placeholder="Breve descripción del producto"></textarea>
         </div>
         <div class="campo">
           <label>Imagen (URL, opcional)</label>
           <input name="imagen" type="url" placeholder="https://...">
-          <div class="ayuda">Si la dejas vacía, se muestra una botella con el color elegido.</div>
+          <div class="ayuda">Si la dejas vacía, se muestra una botella ilustrada con el color elegido.</div>
         </div>
         <div class="fila">
           <div class="campo">
             <label>Color de la botella</label>
-            <input name="color" type="color" value="#6b1f2e" style="height:46px;padding:4px">
+            <input name="color" class="color-input" type="color" value="#6b1f2e">
           </div>
           <div class="campo">
             <label>Disponibilidad</label>
@@ -124,7 +284,10 @@
         </div>
         <div class="acciones-modal">
           <button type="button" class="btn-cancelar" id="btn-cancelar-modal">Cancelar</button>
-          <button type="submit" class="btn-guardar" id="btn-guardar">Guardar producto</button>
+          <button type="submit" class="btn-guardar" id="btn-guardar">
+            <span>Guardar producto</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>
+          </button>
         </div>
       </form>
     </div>

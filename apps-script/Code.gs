@@ -1,5 +1,5 @@
 /*************************************************************
- * MONTAÑES — Backend (Google Apps Script + Google Sheets)
+ * MONTAÑÉS — Backend (Google Apps Script + Google Sheets)
  *
  * PASOS (ver instrucciones abajo del chat):
  *  1) Crea una Google Sheet en blanco.
